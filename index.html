@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Estate Private Listing</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-charcoal': '#1A1A1A',
+                        'brand-gold': '#D4AF37',
+                        'brand-gold-light': '#F3E5AB',
+                        'brand-white': '#FFFFFF',
+                        'brand-gray': '#F9F9F9',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Lato', 'sans-serif'],
+                    },
+                    spacing: {
+                        '128': '32rem',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom overrides for email client compatibility simulation */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #F5F5F5;
+        }
+
+        .text-shadow-sm {
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100 font-sans antialiased text-brand-charcoal">
+
+    <!-- Main Container -->
+    <div class="max-w-[600px] mx-auto bg-white shadow-2xl my-8 overflow-hidden">
+
+        <!-- Pre-header / Brand -->
+        <div class="bg-brand-charcoal py-4 text-center">
+            <span class="text-brand-gold uppercase tracking-[0.3em] text-xs font-semibold">The Private Collection</span>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="relative w-full h-[450px]">
+            <img src="./luxury_hero_property_1769578438308.png" alt="Luxury Penthouse Living Room"
+                class="w-full h-full object-cover">
+
+            <!-- Gradient Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-charcoal/90 via-transparent to-transparent"></div>
+
+            <!-- Hero Content -->
+            <div class="absolute bottom-0 left-0 right-0 p-8 text-center sm:text-left">
+                <p class="text-brand-gold uppercase tracking-widest text-sm mb-2 font-light">Just Listed</p>
+                <h1 class="text-white font-serif text-4xl sm:text-5xl leading-tight mb-4 shadow-black drop-shadow-lg">
+                    The Skyview <br /> Penthouse
+                </h1>
+                <p class="text-gray-300 font-light mb-6 max-w-md">
+                    Experience unparalleled luxury with panoramic city views, bespoke interiors, and world-class
+                    amenities.
+                </p>
+                <a href="#"
+                    class="inline-block bg-brand-gold text-white font-serif tracking-in-wide uppercase text-sm px-8 py-3 hover:bg-white hover:text-brand-charcoal transition duration-300 border border-brand-gold">
+                    Request Private Tour
+                </a>
+            </div>
+        </div>
+
+        <!-- Property Details Grid -->
+        <div class="py-12 px-8 bg-white">
+            <div class="text-center mb-10">
+                <h2 class="font-serif text-3xl text-brand-charcoal mb-3">Curated Features</h2>
+                <div class="h-0.5 w-16 bg-brand-gold mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-8">
+                <!-- Feature 1 -->
+                <div
+                    class="flex flex-col items-center text-center p-4 border border-gray-100 hover:border-brand-gold/30 transition duration-300">
+                    <img src="./icon_bedroom_gold_1769578455001.png" alt="Bedrooms"
+                        class="w-10 h-10 mb-4 object-contain">
+                    <span class="font-serif text-xl text-brand-charcoal">4 Suites</span>
+                    <span class="text-gray-500 text-xs uppercase tracking-wider mt-1">Master Wing</span>
+                </div>
+                <!-- Feature 2 -->
+                <div
+                    class="flex flex-col items-center text-center p-4 border border-gray-100 hover:border-brand-gold/30 transition duration-300">
+                    <img src="./icon_bathroom_gold_1769578473368.png" alt="Bathrooms"
+                        class="w-10 h-10 mb-4 object-contain">
+                    <span class="font-serif text-xl text-brand-charcoal">5.5 Baths</span>
+                    <span class="text-gray-500 text-xs uppercase tracking-wider mt-1">Spa Inspired</span>
+                </div>
+                <!-- Feature 3 -->
+                <div
+                    class="flex flex-col items-center text-center p-4 border border-gray-100 hover:border-brand-gold/30 transition duration-300">
+                    <img src="./icon_sqft_gold_1769578489371.png" alt="Square Feet"
+                        class="w-10 h-10 mb-4 object-contain">
+                    <span class="font-serif text-xl text-brand-charcoal">4,500 Sq Ft</span>
+                    <span class="text-gray-500 text-xs uppercase tracking-wider mt-1">Open Plan</span>
+                </div>
+                <!-- Feature 4 -->
+                <div
+                    class="flex flex-col items-center text-center p-4 border border-gray-100 hover:border-brand-gold/30 transition duration-300">
+                    <svg class="w-10 h-10 mb-4 text-brand-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                        </path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                            d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                    <span class="font-serif text-xl text-brand-charcoal">Tribeca</span>
+                    <span class="text-gray-500 text-xs uppercase tracking-wider mt-1">Prime Location</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Property Description Snippet -->
+        <div class="px-8 pb-12 text-center">
+            <p class="text-gray-600 leading-relaxed font-light font-serif italic text-lg">
+                "where modern architecture meets timeless elegance..."
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <div class="bg-brand-charcoal text-white py-12 px-8 text-center">
+            <h3 class="font-serif text-2xl mb-4 text-brand-gold">SKYVIEW ESTATES</h3>
+            <p class="text-xs text-gray-400 mb-8 tracking-widest uppercase">Global Luxury Real Estate</p>
+
+            <div class="flex justify-center space-x-6 text-sm text-gray-400 mb-8">
+                <a href="#" class="hover:text-white transition">Website</a>
+                <a href="#" class="hover:text-white transition">Listings</a>
+                <a href="#" class="hover:text-white transition">Contact</a>
+            </div>
+
+            <p class="text-[10px] text-gray-600">
+                &copy; 2026 Skyview Estates. All rights reserved. <br />
+                123 Luxury Lane, New York, NY 10001
+            </p>
+        </div>
+    </div>
+
+</body>
+
+</html>
